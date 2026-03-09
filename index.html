@@ -4,73 +4,129 @@
 <title>CyberShield</title>
 
 <style>
+
 body{
-font-family: Arial;
-background-color:#f4f4f4;
-text-align:center;
+font-family: Arial, sans-serif;
+background-color:#eef2f7;
 margin:0;
+text-align:center;
 }
 
-header{
-background-color:#222;
-color:white;
-padding:20px;
+/* Navigation Bar */
+
+nav{
+background:#111;
+padding:15px;
 }
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(90deg,#1e3c72,#2a5298);
+color:white;
+padding:40px;
+}
+
+/* Section */
 
 section{
 padding:30px;
 }
 
+/* Cards */
+
 .card{
 background:white;
-padding:20px;
-margin:20px;
-border-radius:10px;
-box-shadow:0 0 10px rgba(0,0,0,0.1);
+padding:25px;
+margin:20px auto;
+width:60%;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+transition:transform 0.3s;
 }
 
-footer{
-background:#222;
-color:white;
-padding:10px;
+.card:hover{
+transform:scale(1.05);
 }
+
+/* List */
+
+ul{
+text-align:left;
+display:inline-block;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+
 </style>
 
 </head>
 
 <body>
 
+<!-- Navigation -->
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Threats</a>
+<a href="#">Protection</a>
+<a href="#">Contact</a>
+</nav>
+
+<!-- Header -->
+
 <header>
-<h1>CyberShield</h1>
+<h1>🛡 CyberShield</h1>
 <p>Stay Safe in the Digital World</p>
 </header>
+
+<!-- Content Section -->
 
 <section>
 
 <div class="card">
-<h2>Phishing Attacks</h2>
-<p>Phishing is a cyber attack where attackers trick users into revealing personal information like passwords and credit card details.</p>
+<h2>🎣 Phishing Attacks</h2>
+<p>Phishing is a cyber attack where attackers trick users into revealing personal information such as passwords, banking details, or login credentials.</p>
 </div>
 
 <div class="card">
-<h2>Malware Protection</h2>
-<p>Malware includes viruses, worms, and trojans that damage computers or steal data.</p>
+<h2>🦠 Malware Protection</h2>
+<p>Malware includes viruses, worms, spyware, and trojans that damage computers or steal confidential information.</p>
 </div>
 
 <div class="card">
-<h2>Safety Tips</h2>
+<h2>🔒 Safety Tips</h2>
 <ul>
-<li>Use strong passwords</li>
-<li>Do not click suspicious links</li>
+<li>Use strong and unique passwords</li>
+<li>Avoid clicking suspicious links</li>
 <li>Install antivirus software</li>
 <li>Enable two-factor authentication</li>
+<li>Keep your system updated</li>
 </ul>
 </div>
 
 </section>
 
 <footer>
-<p>© 2026 CyberShield Awareness Project</p>
+<p>© 2026 CyberShield | Cyber Security Awareness Project</p>
 </footer>
 
 </body>
